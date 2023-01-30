@@ -31,3 +31,5 @@ Set up our GitHub pages.
 
 Reviewed final document before submission.
 
+Future Meetings will be to discuss additional features of the app, and discuss future submissions
+
