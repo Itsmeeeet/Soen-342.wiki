@@ -5,6 +5,8 @@ Attendees:
          - Samuel Collette 
          - Meet Vora
          - James Bitharas
+         - Brandon Dam
+         - Jackson Jean 
 
 Discussed comparative Study regarding Online Dating Apps. 
 
@@ -20,8 +22,11 @@ Next Meeting will be to discuss the final product presentation and elicitation t
 ## Meeting 2 - January 29th, 2023, 8pm
 Attendees: 
 
-         - Samuel Collette
+         - Samuel Collette 
          - Meet Vora
+         - James Bitharas
+         - Brandon Dam
+         - Jackson Jean 
 
 Discussed elicitation Techniques used for the application
 
