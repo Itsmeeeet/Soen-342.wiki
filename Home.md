@@ -6,7 +6,7 @@ Samuel Collette - samuelcollette1223@hotmail.com
 
 Meet Vora - meetvora02@gmail.com
 
-James Bitharas 
+James Bitharas - jamesbitharas@gmail.com
 
 Jackson Jean 
 
