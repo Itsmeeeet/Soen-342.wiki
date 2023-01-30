@@ -1,5 +1,5 @@
 
-## Meeting 1 - January 26th, 2023
+## Meeting 1 - January 26th, 2023, 5pm
 Attendees: 
 
          - Samuel Collette 
@@ -17,7 +17,7 @@ Discussed product presentation
 
 Next Meeting will be to discuss the final product presentation and elicitation techniques. 
 
-## Meeting 2 - January 29th, 2023
+## Meeting 2 - January 29th, 2023, 8pm
 Attendees: 
 
          - Samuel Collette
